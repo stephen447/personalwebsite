@@ -2,6 +2,10 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Homepage sections
+
+The homepage and navigation follow this order: About Me → Experience → Certificates → Awards → Projects. Experience contains employment history only. Certificates and Awards have independent sections at `#certificates` and `#awards`, with their existing cards and verification links.
+
 ## GitHub Actions
 
 The workflow in `.github/workflows/ci.yml` runs unit tests, ESLint, and Prettier checks as separate jobs on every push and pull request. You can also start it manually from GitHub's Actions tab. It uses Node.js 22 and installs dependencies from `package-lock.json` with `npm ci`.

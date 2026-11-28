@@ -1,3 +1,12 @@
+.projects-holder__container {
+  min-width: 0;
+  padding: var(--space-2) 0 var(--space-6);
+}
+
+.projects-holder__container > .project__container {
+  margin: 0 0 var(--space-4-half);
+}
+
 .projects-holder__title {
   border-bottom: 2px solid var(--color-heading-accent);
   color: var(--color-text-primary);
